@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard | ECLIPSE Learning</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="css/Dashboard.css"/>
+</head>
+<body>
+
+<div class="top-bar">
+  <span>📍 1275 Mark Street, New York</span>
+  <span>✉ info@eclipse.com</span>
+  <span id="topBarUser">Welcome!</span>
+</div>
+
+<header class="main-header">
+  <div class="logo">🎓 ECLIPSE</div>
+  <nav>
+    <ul>
+      <li><a href="Dashboard.html" class="active">Home</a></li>
+      <li><a href="Courses.html">Courses</a></li>
+      <li><a href="Quiz.html">Quiz</a></li>
+      <li><a href="Profile.html">Profile</a></li>
+    </ul>
+  </nav>
+  <button class="apply-btn btn btn-warning" onclick="logout()">Logout</button>
+</header>
+
+<main>
+  <div class="breadcrumb"><a href="Dashboard.html">Home</a> &gt; Dashboard</div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1 id="heroGreeting">Welcome to ECLIPSE!</h1>
+      <p>Explore courses, take quizzes, and track your learning journey.</p>
+      <a href="Courses.html"><button class="btn btn-light fw-bold">Browse Courses</button></a>
+    </div>
+  </section>
+
+  <!-- Category tiles -->
+  <section class="categories">
+    <h2>Best platform to learn everything</h2>
+    <div class="category-grid">
+      <div class="category-card blue">🌐<h4>Language</h4></div>
+      <div class="category-card green">📊<h4>Business</h4></div>
+      <div class="category-card red">📚<h4>Literature</h4></div>
+      <div class="category-card purple">💻<h4>Programming</h4></div>
+    </div>
+  </section>
+
+  <!-- Live stats from API -->
+  <section class="progress-section">
+    <h2>Your Learning Overview</h2>
+
+    <div class="dash-stats-grid">
+      <div class="stat-box">📚 Available Courses<br><strong id="dstat-enrolled">…</strong></div>
+      <div class="stat-box">📝 Total Lessons<br><strong id="dstat-lessons">…</strong></div>
+      <div class="stat-box">🏆 Best Score<br><strong id="dstat-score">—</strong></div>
+      <div class="stat-box">🎓 Best Grade<br><strong id="dstat-grade">—</strong></div>
+    </div>
+
+    <!-- Live course list (read from API) -->
+    <div class="live-section">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
+        <h3 style="margin:0;font-size:16px;color:#0b2c5c">📋 Course Catalogue</h3>
+        <button onclick="loadDashboard()"
+          style="font-size:12px;background:#e2e8f0;border:none;
+                 padding:4px 12px;border-radius:6px;cursor:pointer">↻ Refresh</button>
+      </div>
+      <div id="dashCourseList">
+        <p style="color:#aaa;font-size:13px">Loading from API…</p>
+      </div>
+    </div>
+
+    <!-- Live quiz results -->
+    <div class="live-section" style="margin-top:20px">
+      <h3 style="font-size:16px;color:#0b2c5c;margin-bottom:14px">📊 My Recent Quiz Results</h3>
+      <div id="dashResultList">
+        <p style="color:#aaa;font-size:13px">Loading from API…</p>
+      </div>
+    </div>
+
+    <!-- Per-course progress bars -->
+    <div class="live-section" style="margin-top:20px">
+      <h3 style="font-size:16px;color:#0b2c5c;margin-bottom:14px">📈 My Progress</h3>
+      <div id="progressBarsSection">
+        <p style="color:#aaa;font-size:13px">Loading…</p>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer><p>© 2026 E-Learning Platform</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/Dashboard.js"></script>
+</body>
+</html>

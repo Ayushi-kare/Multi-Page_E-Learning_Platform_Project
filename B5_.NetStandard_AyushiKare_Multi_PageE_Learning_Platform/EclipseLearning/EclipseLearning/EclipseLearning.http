@@ -1,0 +1,6 @@
+@EclipseLearning_HostAddress = http://localhost:5126
+
+GET {{EclipseLearning_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

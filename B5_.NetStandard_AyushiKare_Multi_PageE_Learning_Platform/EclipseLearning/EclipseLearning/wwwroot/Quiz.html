@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz | ECLIPSE Learning</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="css/Quiz.css"/>
+</head>
+<body>
+
+<header class="main-header">
+  <div class="logo">🎓 ECLIPSE</div>
+  <nav>
+    <ul>
+      <li><a href="Dashboard.html">Home</a></li>
+      <li><a href="Courses.html">Courses</a></li>
+      <li><a href="Quiz.html" class="active">Quiz</a></li>
+      <li><a href="Profile.html">Profile</a></li>
+    </ul>
+  </nav>
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</header>
+
+<main>
+  <div class="breadcrumb"><a href="Dashboard.html">Home</a> &gt; Quiz</div>
+
+  <div class="page-header">
+    <h1>🎯 Quiz Centre</h1>
+    <p>Select a quiz, answer all questions, and submit to save your result.</p>
+  </div>
+
+  <section class="quiz-section">
+
+    <!-- Quiz picker — populated live from API -->
+    <div class="quiz-selector-box">
+      <h3>Select a Quiz</h3>
+      <p class="selector-hint">Quizzes are loaded live — any quiz added by your instructor appears here automatically.</p>
+      <div id="quizButtonList"><p class="loading-text">Loading quizzes from API…</p></div>
+    </div>
+
+    <!-- Active quiz — hidden until a quiz is picked -->
+    <div id="activeQuizArea" style="display:none">
+      <div class="quiz-active-header">
+        <h2 id="quizTitle"></h2>
+        <span id="quizSubtitle" class="quiz-subtitle"></span>
+      </div>
+      <div id="quizContainer"></div>
+      <div class="quiz-actions">
+        <button class="btn-submit" id="submitBtn" onclick="submitQuiz()">✅ Submit Quiz</button>
+        <button class="btn-retake" id="retakeBtn" style="display:none" onclick="retakeQuiz()">↻ Retake</button>
+        <span id="answerCount" class="answer-count"></span>
+      </div>
+    </div>
+
+    <!-- Result card -->
+    <div id="result" style="display:none"></div>
+
+    <!-- Result history — pulled from API -->
+    <div class="results-history">
+      <div class="dash-card-header">
+        <h3>📊 Your Result History</h3>
+        <button class="refresh-btn" onclick="loadResultHistory()">↻ Refresh</button>
+      </div>
+      <div id="resultHistoryTable"><p class="loading-text">Loading from API…</p></div>
+    </div>
+
+  </section>
+</main>
+
+<footer><p>© 2026 ECLIPSE E-Learning Platform</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+* { box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body { 
+    font-family: Arial, sans-serif; 
+    background: #f0f4f8; 
+    color: #1a202c; 
+}
+
+.top-bar { 
+    background: #0b2c5c; 
+    color: #fff; 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    padding: 8px 20px; 
+    font-size: 13px; 
+}
+
+.main-header { 
+    background: #fff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 14px 40px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,.1); 
+}
+
+.logo { 
+    font-size: 24px; 
+    font-weight: 800; 
+    color: #0b2c5c; 
+}
+
+nav ul { 
+    list-style: none; 
+    display: flex; 
+    gap: 28px; 
+}
+
+nav a { 
+    text-decoration: none; 
+    color: #333; 
+    font-weight: 500; 
+    font-size: 14px; 
+    padding-bottom: 2px; 
+}
+
+nav a:hover, nav a.active { 
+    color: #0b2c5c; 
+    border-bottom: 2px solid #f5a623; 
+}
+
+.apply-btn { 
+    background: #f5a623; 
+    color: #0b2c5c; 
+    border: none; 
+    padding: 8px 20px; 
+    border-radius: 6px; 
+    font-weight: 700; 
+    cursor: pointer; 
+}
+
+main { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 30px 20px 60px; 
+}
+
+.breadcrumb { 
+    font-size: 13px; 
+    color: #888; 
+    margin-bottom: 20px; 
+}
+
+.breadcrumb a { 
+    color: #0b2c5c; 
+    text-decoration: none; 
+}
+
+.hero { 
+    background: linear-gradient(135deg, #0b2c5c, #2563eb); 
+    border-radius: 16px; 
+    padding: 60px 40px; 
+    color: #fff; 
+    margin-bottom: 36px; 
+}
+
+.hero h1 { 
+    font-size: 32px; 
+    font-weight: 800; 
+    margin-bottom: 10px; 
+}
+
+.hero p { font-size: 15px; 
+    opacity: .85; 
+    margin-bottom: 20px; 
+}
+
+.categories { 
+    margin-bottom: 36px; 
+}
+
+.categories h2 { 
+    font-size: 20px; 
+    font-weight: 700; 
+    color: #0b2c5c; 
+    margin-bottom: 16px;
+}
+
+.category-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 16px; 
+}
+
+.category-card { 
+    border-radius: 12px; 
+    padding: 24px; 
+    text-align: center; 
+    font-size: 26px; 
+    cursor: default; 
+    transition: transform .2s; 
+}
+
+.category-card:hover { 
+    transform: translateY(-3px); 
+}
+
+.category-card h4 { 
+    font-size: 13px; 
+    margin-top: 8px; 
+}
+
+.category-card.blue { 
+    background: #dbeafe; 
+    color: #1d4ed8; 
+}
+
+.category-card.green { 
+    background: #dcfce7; 
+    color: #15803d; 
+}
+.category-card.red { 
+    background: #fee2e2; 
+    color: #b91c1c; 
+}
+.category-card.purple { 
+    background: #ede9fe; 
+    color: #6d28d9; 
+}
+
+.progress-section h2 { 
+    font-size: 20px; 
+    font-weight: 700; 
+    color: #0b2c5c; 
+    margin-bottom: 20px; 
+}
+
+.dash-stats-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 16px; 
+    margin-bottom: 24px; 
+}
+
+.stat-box { 
+    background: #fff; 
+    border-radius: 12px; 
+    padding: 20px; 
+    text-align: center; 
+    box-shadow: 0 2px 8px rgba(0,0,0,.06); 
+    font-size: 13px; 
+    color: #555; 
+}
+
+.stat-box strong { 
+    display: block; 
+    font-size: 28px; 
+    font-weight: 800; 
+    color: #0b2c5c; 
+    margin-top: 6px; 
+}
+
+.live-section { 
+    background: #fff; 
+    border-radius: 12px; 
+    padding: 24px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,.06); 
+}
+
+.dash-course-row {
+     display: flex; 
+     align-items: center; 
+     gap: 12px; 
+     padding: 10px 0; 
+     border-bottom: 1px solid #e2e8f0; 
+     flex-wrap: wrap; 
+    }
+
+.dash-badge { 
+    background: #dbeafe; 
+    color: #1d4ed8; 
+    padding: 3px 10px; 
+    border-radius: 20px; 
+    font-size: 12px; 
+    font-weight: 600; 
+    flex-shrink: 0; 
+}
+
+progress { 
+    appearance: none; 
+}
+
+progress::-webkit-progress-bar { 
+    background: #e2e8f0; 
+    border-radius: 6px; 
+}
+
+progress::-webkit-progress-value { 
+    background: #0b2c5c; 
+    border-radius: 6px; 
+}
+
+footer { 
+    text-align: center; 
+    padding: 24px; 
+    color: #888; 
+    font-size: 13px; 
+    margin-top: 40px; 
+    border-top: 1px solid #e2e8f0; 
+}
+
+@media (max-width: 768px) {
+    .category-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .dash-stats-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .main-header { 
+        padding: 14px 16px; 
+    }
+    nav ul { 
+        gap: 14px; 
+    }
+}
